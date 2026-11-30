@@ -154,7 +154,6 @@
   <ItemGroup>
     <ClCompile Include="Bullet.cpp" />
     <ClCompile Include="Enemies.cpp" />
-    <ClCompile Include="Enemy.cpp" />
     <ClCompile Include="EnemyFast.cpp" />
     <ClCompile Include="EnemyNormal.cpp" />
     <ClCompile Include="EnemyTank.cpp" />
