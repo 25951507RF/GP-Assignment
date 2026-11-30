@@ -15,16 +15,31 @@ public:
 		//texture("assets/player.png"), sprite(texture);
 	}
 	
-	void EnemyTexture()
+	void NormalEnemyStates()
 	{
-		// Normal Enemy Texture
+		// Normal Enemy Texture alive
 
-		// Tank Enemy Texture
-
-		// Fast Enemy Texutre
+		// Normal Enemy Dead
 
 	}
 
+	void FastEnemyStates()
+	{
+		// Fast Enemy alive
+
+		// Fast Enemy dead
+
+
+
+	}
+
+	void TankEnemyStates()
+	{
+		// Tank Enemy alive
+
+		// Tank Enemy dead
+
+	}
 	
 
 };
