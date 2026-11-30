@@ -5,41 +5,30 @@
 
 class TextureManager
 {
-public:
+protected:
+
 	sf::Sprite sprite;
 	sf::Texture texture;
 
-	// Player Texture
-	void PlayerTexture() const
-	{
-		//texture("assets/player.png"), sprite(texture);
-	}
-	
-	void NormalEnemyStates()
-	{
-		// Normal Enemy Texture alive
+public:
 
+	/*void NormalEnemyStates(sf::Texture texture) : sprite(texture)
+	* 
+	* Gets the png icon, and shows it (can be swapped out in future then)
+	* This allows me to create a system where I can easily swap out textures for the ships.
+	* I will have to make some type of simple (collision) somewhere in the enemy files.
+	* 
+	* This is all just to be a plan, none-use currently.
+	* 
+	{
 		// Normal Enemy Dead
+		Display the enemy in the "dead state" 0
 
-	}
+		// Normal Enemy Texture alive
+		Display the enemy in the "alive state" 1
+		
+		
 
-	void FastEnemyStates()
-	{
-		// Fast Enemy alive
-
-		// Fast Enemy dead
-
-
-
-	}
-
-	void TankEnemyStates()
-	{
-		// Tank Enemy alive
-
-		// Tank Enemy dead
-
-	}
-	
+	} */
 
 };
